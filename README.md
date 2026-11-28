@@ -162,3 +162,7 @@ For local frontend work, `frontend/.env.example` shows the `NEXT_PUBLIC_API_URL=
 - The server holds the vault encryption key, so this is not zero-knowledge encryption.
 - Strength checks are local rules for guidance and do not replace a security audit.
 - Admins can manage accounts but cannot read users' master passwords.
+<<<<<<< HEAD
+=======
+
+>>>>>>> 3553ca617b209b08131dc29a431a8acd664d0f91
