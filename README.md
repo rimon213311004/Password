@@ -16,7 +16,7 @@ The site includes a dark dashboard, password health cards, a CSS 3D vault illust
 - View the site on desktop, tablet, and mobile layouts.
 
 Administrators cannot view user master passwords. Master passwords are verified with bcrypt hashes, and saved vault passwords are encrypted at rest. Admin account listing responses contain account metadata and entry counts only.
-
+This is the live link=https://password-sigma-fawn.vercel.app/
 ## Project layout
 
 ```text
